@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Imobiliário</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Using the hero image as the main background for the entire body */
+            background-image: url('https://i.imgur.com/C6pcLi3.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed; /* Ensures the background stays put as you scroll slides */
+            background-position: center;
+        }
+        .slide {
+            display: none;
+        }
+        .slide.active {
+            display: flex;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+    <!-- Presentation Container with semi-transparent background -->
+    <div id="presentation-container" class="relative w-full max-w-5xl min-h-[calc(100vh-2rem)] md:min-h-[600px] bg-black bg-opacity-40 rounded-2xl shadow-xl flex flex-col transition-all duration-500">
+
+        <!-- Slides Container -->
+        <div id="slides-wrapper" class="w-full flex-1 flex transition-all duration-500 ease-in-out">
+            
+            <!-- Slide 1: Title Slide -->
+            <div id="slide-1" class="slide active w-full flex-shrink-0 flex flex-col items-center justify-center p-8 md:p-16 text-center transition-opacity duration-500">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-4">The Londroner | Aerial & Real Estate Photography</h1>
+                <p class="text-lg md:text-2xl font-medium text-gray-200">Serviços Profissionais de Fotografia & Vídeo com Drone</p>
+            </div>
+
+            <!-- Slide 2: About Me -->
+            <div id="slide-2" class="slide w-full flex-shrink-0 flex flex-col items-center justify-center p-8 md:p-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Até agora...</h2>
+                <div class="max-w-xl text-center">
+                    <p class="text-base md:text-lg text-gray-300 leading-relaxed mb-4">
+                        Com mais de uma década de experiência em fotografia, e mais de 6 anos em fotografia imobiliária e aérea, sou apaixonado por capturar a essência de cada propriedade.
+                    </p>
+                    <p class="text-base md:text-lg text-gray-300 leading-relaxed">
+                        Exibi o meu trabalho nas Galerias OXO em Londres na "London Photo Show" e fui publicado numa revista finlandesa de fotografia de rua, demonstrando a minha versatilidade e reconhecimento artístico.
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Slide 5: Services Offered -->
+            <div id="slide-5" class="slide w-full flex-shrink-0 flex flex-col items-center justify-center p-8 md:p-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-8">Serviços</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 w-full max-w-4xl justify-center">
+                    <!-- Re-added the background image for Professional Photography -->
+                    <div class="p-6 rounded-xl flex flex-col items-center text-center relative bg-black bg-opacity-50 border border-gray-700 bg-cover bg-center" style="background-image: url('https://i.imgur.com/2RFs425.jpg');">
+                        <div class="relative z-10 flex flex-col items-center">
+                            <i class="fas fa-camera text-4xl text-white mb-4"></i>
+                            <h3 class="text-xl font-semibold text-white mb-2">Fotografia Profissional</h3>
+                            <p class="text-sm text-gray-200">Fotografias de interior, exterior e detalhe que captam todos os ângulos.</p>
+                        </div>
+                    </div>
+                    <!-- Updated the background image for Aerial Drone Video -->
+                    <div class="p-6 rounded-xl flex flex-col items-center text-center relative bg-black bg-opacity-50 border border-gray-700 bg-cover bg-center" style="background-image: url('https://i.imgur.com/4JyoCVs.jpeg');">
+                        <div class="relative z-10 flex flex-col items-center">
+                            <i class="fas fa-drone text-4xl text-white mb-4"></i>
+                            <h3 class="text-xl font-semibold text-white mb-2">Vídeo Aéreo com Drone</h3>
+                            <p class="text-sm text-gray-200">Imagens aéreas em 4K de alta definição e fotos dinâmicas para mostrar a localização da propriedade.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Interior Photography Portfolio - Now with subtitles -->
+            <div id="slide-6" class="slide w-full flex-shrink-0 flex flex-col items-center p-8 md:p-16 overflow-y-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-8">Interiores</h2>
+                <div class="grid grid-cols-2 gap-4 w-full">
+                    <!-- Photo 1 with subtitle -->
+                    <div class="flex flex-col items-center text-center">
+                        <img src="https://i.imgur.com/qm6Vg9H.jpeg" alt="Imagem de portfólio de interior de sala de estar" class="w-full h-48 object-cover rounded-lg shadow-md transition-transform duration-300 hover:scale-105">
+                        <p class="text-white text-sm mt-2">Santos - Lisboa</p>
+                    </div>
+                    <!-- Photo 2 with subtitle -->
+                    <div class="flex flex-col items-center text-center">
+                        <img src="https://i.imgur.com/5k4p6xd.jpeg" alt="Imagem de portfólio de interior de cozinha" class="w-full h-48 object-cover rounded-lg shadow-md transition-transform duration-300 hover:scale-105">
+                        <p class="text-white text-sm mt-2">Castelo de São Jorge - Lisboa</p>
+                    </div>
+                    <!-- Photo 3 with subtitle -->
+                    <div class="flex flex-col items-center text-center">
+                        <img src="https://i.imgur.com/mxVDgW1.jpeg" alt="Imagem de portfólio de interior de quarto" class="w-full h-48 object-cover rounded-lg shadow-md transition-transform duration-300 hover:scale-105">
+                        <p class="text-white text-sm mt-2">Dreta de L'Eixample - Barcelona</p>
+                    </div>
+                    <!-- Photo 4 with subtitle -->
+                    <div class="flex flex-col items-center text-center">
+                        <img src="https://i.imgur.com/z4cSZcJ.jpeg" alt="Imagem de portfólio de interior de casa de banho" class="w-full h-48 object-cover rounded-lg shadow-md transition-transform duration-300 hover:scale-105">
+                        <p class="text-white text-sm mt-2">Dreta de L'Eixample - Barcelona</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Exterior Photography Portfolio -->
+            <div id="slide-7" class="slide w-full flex-shrink-0 flex flex-col items-center p-8 md:p-16 overflow-y-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-8">Exterior Terrestre & Aéreo</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 w-full max-w-3xl">
+                    <div class="flex flex-col items-center text-center">
+                        <img src="https://i.imgur.com/kRPZ885.jpeg" alt="Imagem de portfólio de exterior" class="w-full h-auto rounded-lg shadow-md transition-transform duration-300 hover:scale-105">
+                        <p class="text-white text-sm mt-2">Vendas Novas - Portugal</p>
+                    </div>
+                    <div class="flex flex-col items-center text-center">
+                        <img src="https://i.imgur.com/vjIPfqY.jpeg" alt="Imagem de portfólio de crepúsculo" class="w-full h-auto rounded-lg shadow-md transition-transform duration-300 hover:scale-105">
+                        <p class="text-white text-sm mt-2">Vendas Novas - Portugal</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Drone Video Portfolio -->
+            <div id="slide-8" class="slide w-full flex-shrink-0 flex flex-col items-center p-8 md:p-16 overflow-y-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4 text-center">Vídeo com Drone</h2>
+                <!-- Video from Google Drive -->
+                <iframe class="w-full h-auto max-w-4xl aspect-video rounded-2xl overflow-hidden shadow-2xl" src="https://drive.google.com/file/d/1zQHXQ6UtDa_bZchf2slFy3RVdO0nzjs3/preview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <p class="text-sm text-gray-400 mt-4 text-center">Video reduzido para 1080p, mas vídeos são filmados em 4K</p>
+            </div>
+
+            <!-- Slide 3: Additional Projects (moved here) -->
+            <div id="slide-3" class="slide w-full flex-shrink-0 flex flex-col items-center justify-center p-8 md:p-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-6 text-center">Outros Projetos</h2>
+                <div class="max-w-xl text-center">
+                    <p class="text-base md:text-lg text-gray-300 leading-relaxed mb-4">
+                        Criei um documento para uma agência de aluguer casas de férias no Panamá, com o objetivo de ajudar os proprietários a melhorar o design das suas casas. A finalidade era torná-las o mais atraente possível para maximizar o revenue.
+                    </p>
+                    <p class="text-base md:text-lg text-gray-300 leading-relaxed">
+                        Além disso, na minha experiência anterior numa startup de short term luxury vacation rentals, desenvolvi um "Guia do Fotógrafo". Este guia instruía os fotógrafos sobre a melhor forma de capturar a essência de uma casa, garantindo que a qualidade visual refletisse o padrão de luxo.
+                    </p>
+                </div>
+            </div>
+
+            <!-- New Slide 4: PDF Documents -->
+            <div id="slide-4" class="slide w-full flex-shrink-0 flex flex-col items-center p-8 md:p-16 overflow-y-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-8 text-center">Documentos Adicionais</h2>
+                <div class="flex flex-col md:flex-row gap-8 w-full max-w-4xl h-full">
+                    <!-- PDF Embed 1 -->
+                    <div class="flex-1 rounded-xl shadow-lg border border-gray-700 overflow-hidden bg-gray-900">
+                        <h3 class="text-xl font-semibold text-white p-4 text-center">Guia do Fotógrafo - Amostra</h3>
+                        <div class="w-full h-[calc(100%-4rem)] p-2">
+                             <!-- The URL has been updated with the PDF link you provided -->
+                            <iframe src="https://docs.google.com/gview?url=https://drive.google.com/uc?id=1tZUodK-Z4_68xA2bRnsUulL4AqXVWj1n&embedded=true" class="w-full h-full" frameborder="0"></iframe>
+                        </div>
+                    </div>
+                    <!-- PDF Embed 2 -->
+                    <div class="flex-1 rounded-xl shadow-lg border border-gray-700 overflow-hidden bg-gray-900">
+                        <h3 class="text-xl font-semibold text-white p-4 text-center">Documento de Design - Amostra</h3>
+                        <div class="w-full h-[calc(100%-4rem)] p-2">
+                            <!-- The URL has been updated with the PDF link you provided -->
+                            <iframe src="https://docs.google.com/gview?url=https://drive.google.com/uc?id=1KRoui88Jl_bpJd3v4vm2iG5bxAmnoK7O&embedded=true" class="w-full h-full" frameborder="0"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 10: Pricing & Packages -->
+            <div id="slide-10" class="slide w-full flex-shrink-0 flex flex-col items-center p-8 md:p-16 overflow-y-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-white text-center">Preços & Pacotes</h2>
+                <p class="text-sm text-center text-gray-400 mb-8">*Todos os pacotes são personalizáveis com mais serviços como Vídeos de Drone</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-5xl">
+                    <!-- Package 1 -->
+                    <div class="bg-gray-800 p-6 rounded-2xl shadow-lg border border-gray-700 text-center">
+                        <h3 class="text-2xl font-bold text-gray-200 mb-2">Pacote Inicial</h3>
+                        <p class="text-lg font-semibold text-white mb-4">Comissão negociável de venda da casa</p>
+                        <ul class="text-left text-gray-300 space-y-2 mb-6">
+                            <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> 1-2 Imagens editadas por divisão (Propriedades até T3)</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> 1 Fotografia Aérea da Propriedade (Restrições de Vôo Aplicáveis)</li>
+                        </ul>
+                    </div>
+                    <!-- Package 2 -->
+                    <div class="bg-gray-700 p-6 rounded-2xl shadow-lg border-2 border-gray-600 text-center scale-105">
+                        <h3 class="text-2xl font-bold text-gray-200 mb-2">Pacote Premium</h3>
+                        <p class="text-lg font-semibold text-white mb-4">Comissão negociável de venda da casa</p>
+                        <ul class="text-left text-gray-300 space-y-2 mb-6">
+                            <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Todos os itens do Pacote Inicial (Propriedades até T6)</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> 2-4 Imagens Editadas por divisão (Propriedades até T3; Acresce a propriedades maiores)</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> 3-5 Fotografias Aéreas da Propriedade (Restrições de Vôo Aplicáveis)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 11: Contact Information -->
+            <div id="slide-11" class="slide w-full flex-shrink-0 flex flex-col items-center justify-center p-8 md:p-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-8 text-center">Entre em contacto!</h2>
+                <div class="bg-gray-800 p-8 rounded-2xl shadow-xl max-w-md w-full text-center">
+                    <p class="text-gray-300 mb-4 font-semibold text-lg">Luís Cutileiro Santos</p>
+                    <p class="text-400 mb-2 text-white"><i class="fas fa-phone mr-2 text-green-400"></i> +351 910 599 626</p>
+                    <p class="text-400 mb-2 text-white"><i class="fab fa-whatsapp mr-2 text-green-400"></i> +44 (0)7453015680</p>
+                    <p class="text-400 mb-2 text-white"><i class="fas fa-envelope mr-2 text-green-400"></i> luis.cutileiro.santos@gmail.com</p>
+                    <div class="flex justify-center mt-4 space-x-4">
+                        <a href="https://www.instagram.com/the_londroner" class="text-gray-400 hover:text-green-500 transition-colors duration-200"><i class="fab fa-instagram text-2xl"></i></a>
+                        <a href="https://www.linkedin.com/in/luiscutileirosantos/" class="text-gray-400 hover:text-green-500 transition-colors duration-200"><i class="fab fa-linkedin text-2xl"></i></a>
+                    </div>
+                </div>
+                </div>
+            
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="absolute bottom-4 left-0 right-0 flex justify-center space-x-4 mb-4">
+            <button id="prev-btn" class="bg-white text-gray-800 py-2 px-6 rounded-full shadow-lg hover:bg-gray-200 transition-colors duration-300">
+                <i class="fas fa-arrow-left mr-2"></i> Anterior
+            </button>
+            <button id="next-btn" class="bg-white text-gray-800 py-2 px-6 rounded-full shadow-lg hover:bg-gray-200 transition-colors duration-300">
+                Próximo <i class="fas fa-arrow-right ml-2"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript for Slideshow Logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = document.querySelectorAll('.slide');
+            const nextBtn = document.getElementById('next-btn');
+            const prevBtn = document.getElementById('prev-btn');
+            let currentSlideIndex = 0;
+
+            /**
+             * Updates the visibility of the slides to show only the active one.
+             * @param {number} index The index of the slide to display.
+             */
+            const showSlide = (index) => {
+                slides.forEach((slide) => {
+                    slide.classList.remove('active');
+                    slide.style.display = 'none'; // Ensure it's hidden for screen readers
+                });
+                slides[index].classList.add('active');
+                slides[index].style.display = 'flex'; // Display the active slide
+            };
+
+            /**
+             * Advances to the next slide, looping back to the beginning if at the end.
+             */
+            const nextSlide = () => {
+                currentSlideIndex = (currentSlideIndex + 1) % slides.length;
+                showSlide(currentSlideIndex);
+            };
+
+            /**
+             * Goes back to the previous slide, looping to the end if at the beginning.
+             */
+            const prevSlide = () => {
+                currentSlideIndex = (currentSlideIndex - 1 + slides.length) % slides.length;
+                showSlide(currentSlideIndex);
+            };
+
+            // Add event listeners for the navigation buttons
+            nextBtn.addEventListener('click', nextSlide);
+            prevBtn.addEventListener('click', prevSlide);
+
+            // Initialize the slideshow
+            showSlide(currentSlideIndex);
+        });
+    </script>
+</body>
+</html>
